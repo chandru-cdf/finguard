@@ -1,33 +1,27 @@
-# FinGuard – Financial Fraud Detection System
+# FinGuard – Financial Fraud Detection & Compliance System
 
-## About the Project
-FinGuard is a financial security application designed to identify potentially fraudulent transactions and improve financial monitoring. It uses Optical Character Recognition (OCR) and Machine Learning techniques to extract, process, and analyze financial transaction data.
+FinGuard is a full-stack financial security and compliance platform combining OCR document extraction, machine learning anomaly/fraud detection, document tampering & blockchain integrity checks, tax/GST validation, audit reporting, and a Flutter client application.
 
-## Key Features
-- **Document Processing:** Extracts financial information from uploaded documents using EasyOCR.
-- **Transaction Analysis:** Processes and analyzes transaction details.
-- **Fraud Detection:** Identifies potentially suspicious transaction patterns.
-- **Backend API:** Handles application requests using FastAPI.
-- **Database Management:** Stores and manages transaction information using PostgreSQL.
-- **Risk Analysis:** Helps identify unusual financial activities.
+## Project Structure
+- `backend/` — API routes, controllers, services, database setup (`database/`), ML/OCR/forensics/tax/blockchain modules, and tests
+- `frontend/` — Flutter mobile/desktop application (`lib/` screens, models, providers, services, and widgets)
+- `database/` — SQL schema and seed scripts (`schema.sql`, `seed.sql`)
+- `documentation/` — API documentation (`api_docs.md`) and Postman collection
 
-## Technologies Used
-- Python
-- FastAPI
-- PostgreSQL
-- EasyOCR
-- Machine Learning
-- REST APIs
+## Core Capabilities
+- **OCR & Document Processing:** Extracts structured fields from financial documents (`ocr/`, `forensics/`)
+- **Fraud & Anomaly Detection:** ML-based transaction/document risk analysis (`ml/`, including Isolation Forest training and detection)
+- **Integrity & Blockchain Verification:** Tampering detection and smart contract integrity tracking (`DocumentIntegrity.sol`, `blockchain_service.py`, `tampering_service.py`)
+- **Tax & Compliance:** GST validation, tax calculations, and compliance checks (`tax/`)
+- **Reporting & Analytics:** Audit report generation and analytics dashboards (`reports/`, `analytics_service.py`)
+- **Client App:** Multi-screen Flutter UI for dashboards, document upload, fraud alerts, tax compliance, integrity verification, and reports (`frontend/lib/`)
 
-## Project Objective
-To develop an intelligent financial monitoring system that helps identify suspicious transactions, improve financial transparency, and support fraud prevention through automated data analysis.
+## Getting Started
 
-## Future Enhancements
-- Real-time fraud detection
-- Advanced machine learning models
-- Automated fraud alerts
-- Improved dashboard and reporting
-- Banking API integration
-
-## Project Status
-Academic Project
+### 1. Backend Setup
+```bash
+cd backend
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+copy .env.example .env
