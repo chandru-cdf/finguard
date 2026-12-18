@@ -1,0 +1,63 @@
+# Python Virtual Environment & Bytecode
+backend/venv/
+backend/env/
+ENV/
+env/
+venv/
+*.py[cod]
+*$py.class
+__pycache__/
+
+# Environment Variables & Secrets
+.env
+backend/.env
+*.env.local
+
+# IDE & Editor Settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Uploads & Temporary Cache
+backend/app/uploads/*
+!backend/app/uploads/.gitkeep
+*.log
+*.sqlite
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+
+# Machine Learning & Model Checkpoints
+*.joblib
+*.pkl
+*.onnx
+
+# Flutter / Dart Build Files (for future Phase)
+frontend/.dart_tool/
+frontend/.idea/
+frontend/build/
+frontend/.packages
+
+backend/uploads/
+frontend/android/build/
+
+# Android APK files
+*.apk
+*.aab
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Additional environment secrets
+.env.*
+!.env.example
+
+# Flutter generated files
+frontend/.flutter-plugins-dependencies
+frontend/android/.gradle/
+frontend/android/.kotlin/
+frontend/android/local.properties

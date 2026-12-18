@@ -1,0 +1,17 @@
+Flask
+Flask-JWT-Extended
+Flask-CORS
+Flask-SQLAlchemy
+PyMySQL
+pandas
+numpy
+scikit-learn
+joblib
+opencv-python
+Pillow
+pytesseract
+web3
+python-dotenv
+bcrypt
+pdf2image
+pypdf
